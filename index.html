@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100E0A">
+  <meta name="description" content="Download the latest official CASÀTO GOLD Android app for the jewellery workshop.">
+  <title>CASÀTO GOLD — Download Android App</title>
+  <link rel="icon" type="image/png" href="casato_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Raleway:wght@400;500;600;700&family=Spline+Sans+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <main class="page">
+    <!-- Hero / Download Card -->
+    <section class="hero card">
+      <div class="brand-lockup">
+        <div class="logo-ring">
+          <img src="casato_logo.png" alt="CASÀTO GOLD logo" class="logo" width="76" height="76">
+        </div>
+        <div class="eyebrow">PRIVATE WORKSHOP RELEASE</div>
+        <h1>CASÀTO GOLD</h1>
+        <p class="tagline">Jewellery Production &amp; Order Tracker</p>
+      </div>
+
+      <div class="version-row" aria-live="polite">
+        <span class="version-badge" id="versionBadge">v1.0.0 · Build 1</span>
+        <span class="updated-text" id="updatedText">Official Android APK</span>
+      </div>
+
+      <a
+        id="downloadBtn"
+        class="btn-download is-loading"
+        href="#download"
+        role="button"
+        aria-disabled="true"
+      >
+        <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 0 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v1.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 20.5V19a1 1 0 0 1 1-1Z"/>
+        </svg>
+        <span id="downloadBtnLabel">Checking latest version…</span>
+      </a>
+
+      <p class="download-hint" id="downloadHint">
+        Free direct install · Android 8.0+ · Keeps all data safe
+      </p>
+    </section>
+
+    <!-- What's New Card -->
+    <section class="card" aria-labelledby="whatsNewHeading">
+      <div class="section-header">
+        <span class="section-dot" aria-hidden="true"></span>
+        <h2 id="whatsNewHeading">What&rsquo;s New</h2>
+      </div>
+      <div id="releaseNotes" class="notes-list">
+        <p class="notes-item">Loading latest release notes…</p>
+      </div>
+    </section>
+
+    <!-- 3-Step Install / Update Guide -->
+    <section class="card" aria-labelledby="guideHeading">
+      <div class="section-header">
+        <span class="section-dot" aria-hidden="true"></span>
+        <h2 id="guideHeading">How to Install or Update</h2>
+      </div>
+
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">1</span>
+          <div class="step-body">
+            <h3>Download the APK</h3>
+            <p>Tap <strong>Download Android APK</strong> above and wait for the file to finish downloading.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-num">2</span>
+          <div class="step-body">
+            <h3>Open &amp; Install</h3>
+            <p>Tap the downloaded file. If Android asks, allow <em>Install unknown apps</em> for your browser once, then tap <strong>Install</strong> or <strong>Update</strong>.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-num">3</span>
+          <div class="step-body">
+            <h3>Open the App</h3>
+            <p><strong>Do not uninstall</strong> the old app. Updating installs right over it and keeps all your orders, photos, and logins safe in Supabase.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- iPhone Note -->
+    <aside class="notice" role="note">
+      <svg class="notice-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 5a1.25 1.25 0 1 1 0 2.5A1.25 1.25 0 0 1 12 7Zm1.25 10.5h-2.5v-1.6h.65v-4.2h-.65v-1.6h2.25v5.8h.25v1.6Z"/>
+      </svg>
+      <p>
+        <strong>Using an iPhone?</strong> This <code>.apk</code> file is for <strong>Android phones only</strong>. iPhones cannot install APK files directly — please contact Admin for iPhone access.
+      </p>
+    </aside>
+
+    <footer class="footer">
+      <p>CASÀTO GOLD &middot; PRECISION &middot; PURITY &middot; CRAFT</p>
+      <p class="footer-sub">All workshop orders sync securely via Supabase cloud.</p>
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
